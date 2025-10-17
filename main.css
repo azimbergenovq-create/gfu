@@ -1,0 +1,194 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background-color: #000000;
+}
+.container{
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+}
+.header__nav{
+    display: flex;
+    gap: 210px;
+    justify-content: space-between;
+}
+.header__link{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+.header__left{
+    display: flex;
+    gap: 38px;
+    align-items: center;
+}
+.header{
+background-color: #272C3D;
+height: 70px;
+}
+.header__list{
+    font-family: "Quantico";
+    font-size: 20px;
+    font-weight: 400;
+    color: #ffff;
+
+}
+.header__list:hover{
+    color: #FF9C28;
+}
+.header__link{
+    margin-top: 21px;
+    margin-left: 25px;
+}
+input{
+width: 241px;
+height: 30px;
+margin-top: 20px;
+background-color: #404864;
+border-radius: 5px;
+}
+select{
+    width: 165px;
+    height: 30px;
+    background-color: #00000080;
+    color: #FFFFFFCC;
+    margin-top: 20px;
+
+}
+.containerrr{
+    max-width: 1340px;
+    width: 100%;
+  margin: 0 auto;
+}
+.bacground__img{
+    background-image: url(./images/Bg.png);
+    background-repeat: no-repeat;
+   background-size: cover;
+    height: 554px;
+}
+.section__one{
+    font-family: "Quantico";
+    font-size: 32px;
+    font-weight: 400px;
+    color: #FFFFFF;
+    text-align: center;
+    margin-top: 15px;
+}
+.section__two{
+    display: flex;
+    gap: 41px;
+    margin-top: 15px;
+    margin-left: 60px;
+}
+ .section__three{
+    width: 22px;
+    height: 44px;
+    margin-top: 110px;
+
+}
+.section__four{
+      width: 22px;
+    height: 44px;
+ margin-top: 110px;
+transform: rotate(180deg);
+} 
+.containerrrr{
+    max-width: 1189px;
+    width: 100%;
+    margin: 0 auto;
+}
+.section__sentence{
+    font-family:"Quantico" ;
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 400px;
+}
+.section__text{
+     font-family:"Quantico" ;
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 400px; 
+}
+.wow__one{
+    font-family:"Quantico" ;
+    color: #BFBFBF;
+    font-size: 14px;
+    font-weight: 400px;
+    margin-top: 140px; 
+}
+.hero__one{
+        font-family:"Quantico" ;
+    color: #BFBFBF;
+    font-size: 14px;
+    font-weight: 400px; 
+  
+}
+.section__third{
+    width: 1200px;
+    height: 928px;
+    background-color: #1B1E27;
+
+}
+.section__spider{
+     display: flex;
+    gap: 17px;
+    /* width: 740px; */
+}
+.section__fourth{
+  
+    margin-top: 61px;
+    margin-left: 245px;
+}
+.section__tony{
+    display: flex;
+    gap: 17px;
+}
+.section__fifth{
+    margin-top: 142px;
+    margin-left:226px ;
+}
+.hero__one{
+    margin-top: 220px;
+
+}
+.container__one{
+    max-width: 1400px;
+    width: 100%;
+margin: 0 auto;
+}
+.footer__list{
+    font-family: "Quantico";
+    font-size: 20px;
+    font-weight: 400;
+    color: #ffff;
+
+}
+.footer__list:hover{
+    color: #FF9C28;
+}
+footer{
+background-color: #272C3D;
+height: 70px;
+}
+.footer__nav{
+    display: flex;
+    gap: 210px;
+    justify-content: space-between;
+}
+.footer__link{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+.foooter__img{
+margin-top: 22px;
+margin-left: 47px;
+}
+
+
